@@ -1,7 +1,3 @@
-19, breaking websites so your users don't
+search sqlite, then quickly change it to postgres. some sites will still show you sqlite.
 
-- [queuejump](https://github.com/01shrvan/queuejump) makes server replies arrive late and catches what breaks
-- [weft](https://github.com/01shrvan/weft) is an http/2 server in rust with zero dependencies
-- [learn data systems](https://learn-data-systems.vercel.app) is a free course you play with in the browser
-
-i write about it at [shrvan.xyz](https://www.shrvan.xyz/writings)
+i built [queuejump](https://github.com/01shrvan/queuejump) to catch that. it broke 2 of the 10 real sites i tried. [here's how](https://www.shrvan.xyz/writings/the-old-reply-that-landed-last)
