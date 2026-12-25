@@ -1,3 +1,5 @@
-search sqlite, then quickly change it to postgres. some sites will still show you sqlite.
+hey, i'm shrvan.
 
-i built [queuejump](https://github.com/01shrvan/queuejump) to catch that. it broke 2 of the 10 real sites i tried. [here's how](https://www.shrvan.xyz/writings/the-old-reply-that-landed-last)
+most of my ideas die in my notes app. the ones that make it out end up here, usually broken at first.
+
+i like building things that can prove me wrong, and [writing about it](https://www.shrvan.xyz/writings) when they do.
